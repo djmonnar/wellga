@@ -427,5 +427,3 @@ section { padding: 76px 0; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* Pending menu names remain explicit until the original is confirmed. */
-.meal-pending { color: #a65c32; font-weight: 650; }
