@@ -427,10 +427,5 @@ section { padding: 76px 0; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* December 2026 menu photograph: preserve the provided photo and frame the sheet. */
-.meal-source { margin: 0; }
-.meal-source > a { display: block; border: 1px solid var(--line); background: #f6f5ef; }
-.meal-source__crop { position: relative; aspect-ratio: 1145 / 1500; overflow: hidden; }
-.meal-source__crop img { position: absolute; width: 134.1485%; max-width: none; height: auto; left: -16.5939%; top: -31.7333%; }
-.meal-source figcaption { margin-top: 12px; font-size: 12px; line-height: 1.8; color: var(--ink-soft); }
-.meal-source > a:focus-visible { outline: 3px solid var(--sage-deep); outline-offset: 4px; }
+/* Pending menu names remain explicit until the original is confirmed. */
+.meal-pending { color: #a65c32; font-weight: 650; }
